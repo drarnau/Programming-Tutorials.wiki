@@ -4,4 +4,4 @@
 - Markdown language offers a neat way to write pseudo-code. [See this question at StackOverflow](https://stackoverflow.com/questions/34903115/is-it-possible-to-create-a-code-block-of-pseudocode-in-r-markdown-knitr).
 - Do **not** organize references as you would in a Latex document, use hyperlinks and information in brackets, instead.
 - Avoid linking other resources of the course like slides or example code provided in StudyNet.
-- There is a folder named `imgs` where you can store image files to display in your tutorial. The naming convention should follow ´NN_BriefDescription.png´ where ´NN´ is the number of your tutorial.
+- There is a folder named `imgs` where you can store image files to display in your tutorial. The naming convention should follow `NN_BriefDescription.png` where `NN` is the number of your tutorial.
