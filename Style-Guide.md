@@ -5,3 +5,4 @@
 - Do **not** organize references as you would in a Latex document, use hyperlinks and information in brackets, instead.
 - Avoid linking other resources of the course like slides or example code provided in StudyNet.
 - There is a folder named `imgs` where you can store image files to display in your tutorial. The naming convention should follow `NN_BriefDescription.png` where `NN` is the number of your tutorial.
+- Avoid linking images directly from a website. Download the image and store it in the `imgs` folder. Use and name this images properly.
