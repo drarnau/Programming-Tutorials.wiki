@@ -1,4 +1,5 @@
-* Each Tutorial should contain a table of contents at the beginning with links to main sections.
+* Each Tutorial should contain a Table of Contents at the beginning with links to main sections.
+* Only the main sections (one `#`) of the tutorial need to appear on the Table of Contents.
 * Tutorials should be self-contained.
 * Whenever writing text in a Jupyter Notebook, use only Markdown and Latex equations. Avoid (as much as possible) the use of HTML.
 * Markdown language offers a neat way to write pseudo-code. [See this question at StackOverflow](https://stackoverflow.com/questions/34903115/is-it-possible-to-create-a-code-block-of-pseudocode-in-r-markdown-knitr).
